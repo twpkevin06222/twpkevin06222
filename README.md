@@ -1,8 +1,8 @@
 # Hallo, I'm Kevin 
 <!-- <img src="https://github.com/twpkevin06222/twpkevin06222/blob/main/img/pacman.gif" width="2px"> -->
-<h3 align="left">AI Researcher with more than three years of experience in Machine Learning, specifically in Deep Learning for medical image analyses.</h3>
+<h3 align="left">AI Engineer with more than five years of experience in AI, specifically in Deep Learning for medical imaging.</h3>
 
-- 🌱 I’m currently learning **Reinforcement Learning, NLP, Graph Neural Network**
+- 🌱 I’m currently learning **AI Infrastructure and Operations, MLOps**
 
 - 💬 Ask me about **Python, Tensorflow**
 
@@ -20,11 +20,6 @@
 ![](https://img.shields.io/badge/Framework-OpenCV-informational?style=flat&logo=opencv&logoColor=white&color=2bbc8a)
 ![](https://img.shields.io/badge/Framework-pandas-informational?style=flat&logo=pandas&logoColor=white&color=2bbc8a)
 ![](https://img.shields.io/badge/Database-MySQL-informational?style=flat&logo=mysql&logoColor=white&color=2bbc8a)
-
-## &#x1f4c8; GitHub Stats
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=twpkevin06222&show_icons=true&locale=en&layout=compact&theme=dracula&langs_count=3" alt="twpkevin06222" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=twpkevin06222&show_icons=true&locale=en&theme=dracula" alt="twpkevin06222" /></p>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
