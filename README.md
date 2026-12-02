@@ -76,6 +76,11 @@ flowchart LR
 
 **Recently:**
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#90](https://github.com/twpkevin06222/pathotrain/pull/90) in [twpkevin06222/pathotrain](https://github.com/twpkevin06222/pathotrain)
+2. 💪 Opened PR [#90](https://github.com/twpkevin06222/pathotrain/pull/90) in [twpkevin06222/pathotrain](https://github.com/twpkevin06222/pathotrain)
+3. 🎉 Merged PR [#89](https://github.com/twpkevin06222/pathotrain/pull/89) in [twpkevin06222/pathotrain](https://github.com/twpkevin06222/pathotrain)
+4. 💪 Opened PR [#89](https://github.com/twpkevin06222/pathotrain/pull/89) in [twpkevin06222/pathotrain](https://github.com/twpkevin06222/pathotrain)
+5. 🎉 Merged PR [#27](https://github.com/twpkevin06222/pathoinfer/pull/27) in [twpkevin06222/pathoinfer](https://github.com/twpkevin06222/pathoinfer)
 <!--END_SECTION:activity-->
 
 <picture>
