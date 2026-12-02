@@ -30,6 +30,9 @@ flowchart LR
 | [**patchology**](https://github.com/twpkevin06222/patchology) | Turns gigapixel H&E slides into clean training tiles: tissue detection, artifact removal, square or hexagonal grids (OpenSlide / fastslide backends). |
 | [**pathotrain**](https://github.com/twpkevin06222/pathotrain) | One training framework for segmentation, detection, image synthesis, self-supervised learning, VLM and CLIP, with SOTA models for the GPU-poor. |
 | [**pathoinfer**](https://github.com/twpkevin06222/pathoinfer) | Slide-level inference: stitches tile predictions into seamless outputs, with ONNX/TensorRT runtimes and Triton/vLLM serving. |
+| **PathoLamina** ([▶️ demo](https://www.youtube.com/watch?v=-QDtN-UNEDc)) | Web platform for whole-slide images: projects and slide upload, a fast deck.gl viewer, millions of AI annotations with editing and provenance, and pathoinfer analysis jobs. |
+
+[![Watch the PathoLamina demo on YouTube](https://img.youtube.com/vi/-QDtN-UNEDc/hqdefault.jpg)](https://www.youtube.com/watch?v=-QDtN-UNEDc)
 
 ## 🏆 Selected work
 
