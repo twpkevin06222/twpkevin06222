@@ -70,18 +70,9 @@ flowchart LR
 ## 📈 Activity
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=twpkevin06222&show_icons=true&hide_border=true&theme=transparent&title_color=2bbc8a&icon_color=2bbc8a" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=twpkevin06222&layout=compact&hide_border=true&theme=transparent&title_color=2bbc8a" alt="Top languages" />
+  <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="165" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
-
-**Recently:**
-<!--START_SECTION:activity-->
-1. 🎉 Merged PR [#90](https://github.com/twpkevin06222/pathotrain/pull/90) in [twpkevin06222/pathotrain](https://github.com/twpkevin06222/pathotrain)
-2. 💪 Opened PR [#90](https://github.com/twpkevin06222/pathotrain/pull/90) in [twpkevin06222/pathotrain](https://github.com/twpkevin06222/pathotrain)
-3. 🎉 Merged PR [#89](https://github.com/twpkevin06222/pathotrain/pull/89) in [twpkevin06222/pathotrain](https://github.com/twpkevin06222/pathotrain)
-4. 💪 Opened PR [#89](https://github.com/twpkevin06222/pathotrain/pull/89) in [twpkevin06222/pathotrain](https://github.com/twpkevin06222/pathotrain)
-5. 🎉 Merged PR [#27](https://github.com/twpkevin06222/pathoinfer/pull/27) in [twpkevin06222/pathoinfer](https://github.com/twpkevin06222/pathoinfer)
-<!--END_SECTION:activity-->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/twpkevin06222/twpkevin06222/output/snake-dark.svg" />
