@@ -32,8 +32,6 @@ flowchart LR
 | [**pathoinfer**](https://github.com/twpkevin06222/pathoinfer) | Slide-level inference: stitches tile predictions into seamless outputs, with ONNX/TensorRT runtimes and Triton/vLLM serving. |
 | **PathoLamina** ([▶️ demo](https://www.youtube.com/watch?v=-QDtN-UNEDc)) | Web platform for whole-slide images: projects and slide upload, a fast deck.gl viewer, millions of AI annotations with editing and provenance, and pathoinfer analysis jobs. |
 
-[![Watch the PathoLamina demo on YouTube](https://img.youtube.com/vi/-QDtN-UNEDc/hqdefault.jpg)](https://www.youtube.com/watch?v=-QDtN-UNEDc)
-
 ## 🏆 Selected work
 
 - **[Deep Attention Network for BraTS20](https://github.com/twpkevin06222/Deep-Attention-Network-for-BraTS20)**: deep supervised attention networks for pixel-wise brain tumour segmentation (Data & Knowledge Engineering Group, OVGU Magdeburg).
