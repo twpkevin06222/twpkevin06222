@@ -23,6 +23,8 @@ flowchart LR
     B --> C[pathotrain<br/>segmentation · detection · SSL · VLM/CLIP]
     C --> D[pathoinfer<br/>ONNX/TensorRT · Triton · vLLM]
     D --> E[Slide-level outputs<br/>parquet · overlays]
+    E --> F[PathoLamina<br/>deck.gl viewer · annotations · provenance]
+    F -. analysis jobs .-> D
 ```
 
 | Project | What it solves |
@@ -49,7 +51,6 @@ flowchart LR
 **Languages** &nbsp;
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
 
 **Modelling** &nbsp;
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
