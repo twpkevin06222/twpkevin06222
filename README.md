@@ -10,6 +10,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-twpkevin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/twpkevin/)
 [![Email](https://img.shields.io/badge/Email-Contact_me-2bbc8a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tengwaipokevin@gmail.com)
+[![CV](https://img.shields.io/badge/CV-Download-EA4335?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1n2HXNdhvn_YZL2DdkzGQeKMqXZyHcBC7/view?usp=drive_link)
 
 ---
 
