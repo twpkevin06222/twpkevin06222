@@ -39,7 +39,7 @@ flowchart LR
 
 - **[Deep Attention Network for BraTS20](https://github.com/twpkevin06222/Deep-Attention-Network-for-BraTS20)**: deep supervised attention networks for pixel-wise brain tumour segmentation (Data & Knowledge Engineering Group, OVGU Magdeburg).
 - **[Trauma THOMPSON Challenge 2025](https://github.com/twpkevin06222/trauma_thompson)**: SOTA models on trauma resuscitation videos for surgical workflow understanding.
-- **[mlops](https://github.com/twpkevin06222/mlops)**: notes and workflows for taking models to production.
+- **[scaenographia](https://github.com/twpkevin06222/scaenographia)**: local-first 3D house reconstruction from a 2D floor plan and a walkthrough video, with prompt-based interior design in three.js.
 
 ## 🌱 Now
 
@@ -56,10 +56,13 @@ flowchart LR
 **Modelling** &nbsp;
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![JAX](https://img.shields.io/badge/JAX-A8B9CC?style=flat&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![Unsloth](https://img.shields.io/badge/Unsloth-1BB38D?style=flat&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAEz0lEQVR42n2UWWxUZRhAz3%2FvnYVOOwszFFrsAkinQGmDtCraB5aEKMhWFg0VookNEckgaCSGKJIgbxVQYjAuFGIkLMEHo5bNtEUqRkAQCkNLSanATFtKO52Wmblz7%2F19gBj6oOfxezj5Hr7vCCmlJoQwDClXYVmfqoriBkRLvFs09d6idbCXXj2BbpkIYLQzk%2Bm%2BXF7KLsJncyKRgEDwEAFgGMZ6RVV3CiCSjMuvOi%2BI8%2F130U2TlJkmYRoMmjpDmAylUygIAg4Xb41%2FmjX50wEeaUEYhrFGVdU9gLwUi%2FJxW5MYMHQwLVIaZHtGkqnZ8Sl2%2FEloS%2FZz4M5lnKpGv5Hi1bwyvixbgENRH25omKalKgptg71sunZCGFISTyUZPyaXSj2LnjMXibS2E%2B3o5Nqly3ywfRunZ4xmz6VGfKqDLn2IV56YyrfTqpBIhCWlTJpp1l%2BppzMRY0BPMLNgEoWNN%2FhsyzaudLTzOF63hzdWrSYv9DJbOs4wwlKI6HF2TZ1HaNwzCCmldfhui9jRfhbTNCgZW8hTJ2%2Bybu3afyVZWVnE4%2FFh4uVz51G%2B%2B30%2BbG0gS7Hh0hz8Wvk6im6Z4vtImAeGTtKuMLPPzuaN71IwrpC9e%2FcSDoepra0lEAhQXV3NihUrADh8%2FCeS351iTsEkEuk0PfoQ%2BzovobXEu2mJd9OdjDNnbAl%2F7DxCLPmAyTm5hMNh8vPzqampwev1UlhYSEVFBbNmzSIUCnHg6zpeW%2FYNv2gCl9A43tOO9tdAF92pIQakQa6u0dB4GiEEvzU3kz1qFOfOnaO8vJxly5aRSqWora0lGAyyuGoJhw8ewnm7D3%2BWG2MwQWcyhhZNDRJPp9AcdryxFDfabwAQCoWIxWKsXLmShoYGzp8%2Fz%2BzZs2lubmbr1q2omgZCkO4bwOVxEiOBgURREFhITNPE43ZT%2BXwlQgiKioqoq6sjGAzS1NREIBDA5%2FPhcrlwu9309%2FWhSbCcNtKmgV2oOBQNJT%2FDg6ooyJROva2f5%2BbNxbIs1q1bxyc7dlBcXMzb69dTWVlJaWkp%2B%2FfvZ8OGDQghyHZ7EXnZJFJJXDY7Y%2BwutArvWDw2J3ErQetAD9MdKtMmTaGjO8o7Gzdy6OBBFixaiN%2Fvp7GxkWPHjlFfXw%2FA%2FCWLuWFLoukGpl2lJMOPkFLKpecO8XO0FYfDQY1jHAszCzh7qoHcogk0nTzFF7s%2Fp%2BqF%2BRyt%2FxGAwOgcFi2uYs3aN%2Bk0hohEI1zouM7yylkPD7vx%2Fi0xt3k%2FHtWBzW4j0%2Bak3JNDl5pmXiwDR2uEsdUvcqRmM4GcPJZWVZEzZjS370a43d6BnohTUVbKxOIgwpSWVBCEWurZ3f47uc5MkqaBbhlIS1Lg8ePMdCGu3GF7%2FkzyC%2FPo6bnH1fB1MNMEJxRSVlqCx%2BN9VBvTtISioFsG1ReOih%2Bi18lxZCIQKAiG0An2KnyUPYMRnkyutrahJx9QGnySksnFeLy%2BYS85LF9J0%2BC9ayfEvs6LOBSVDLuD7ITCJmUydkWh%2B14XEwvyKJsyGY9vuIhhgZVGSEXd9WgmT%2FbcFHV%2FX%2BTP%2Fggr4qN41jaSEd4MSoJBRvr9%2FC9SSu1RtVeb0uwzpGlKKS0ppbx2PyrDbW2yuysqH8eyLPlf%2FAPy2Evsl3ul2QAAAABJRU5ErkJggg%3D%3D&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 
 **Serving & infra** &nbsp;
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat&logo=nvidia&logoColor=white)
