@@ -40,6 +40,7 @@ flowchart LR
 - **[Deep Attention Network for BraTS20](https://github.com/twpkevin06222/Deep-Attention-Network-for-BraTS20)**: deep supervised attention networks for pixel-wise brain tumour segmentation (Data & Knowledge Engineering Group, OVGU Magdeburg).
 - **[Trauma THOMPSON Challenge 2025](https://github.com/twpkevin06222/trauma_thompson)**: SOTA models on trauma resuscitation videos for surgical workflow understanding.
 - **[scaenographia](https://github.com/twpkevin06222/scaenographia)**: local-first 3D house reconstruction from a 2D floor plan and a walkthrough video, with prompt-based interior design in three.js.
+- **[img2print](https://github.com/twpkevin06222/2d-to-plastic)**: turns a photo into a multi-colour, print-ready 3MF for Bambu Lab 3D printers ([demo video](https://www.youtube.com/watch?v=bRVWlu7py5o)).
 
 ## 🌱 Now
 
