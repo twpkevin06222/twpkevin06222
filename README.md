@@ -18,15 +18,10 @@
 
 An end-to-end stack for whole-slide images (WSI), designed to run well on modest GPUs.
 
-```mermaid
-flowchart LR
-    A[🧫 Whole-slide image] --> B[patchology<br/>tissue detection · tiling]
-    B --> C[pathotrain<br/>segmentation · detection · SSL · VLM/CLIP]
-    C --> D[pathoinfer<br/>ONNX/TensorRT · Triton · vLLM]
-    D --> E[Slide-level outputs<br/>parquet · overlays]
-    E --> F[PathoLamina<br/>deck.gl viewer · annotations · provenance]
-    F -. analysis jobs .-> D
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/wsi-stack-dark.png">
+  <img alt="WSI stack: whole-slide image → patchology (tiling) → pathotrain (training) → pathoinfer (inference) → slide-level outputs → PathoLamina (viewer & annotation), with analysis jobs flowing back from PathoLamina to pathoinfer" src="img/wsi-stack-light.png">
+</picture>
 
 | Project | What it solves |
 |---|---|
